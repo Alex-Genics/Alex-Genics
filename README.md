@@ -1,6 +1,6 @@
 # Hi 👋, I'm Alex Genics
 
-### A budding Typescript developer
+### A budding FullStack Developer
 
 - 🔭 I'm currently working on **a Typescript project**
 
